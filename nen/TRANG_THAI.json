@@ -1,25 +1,25 @@
 {
- "lan_ghi_cuoi_utc": "2026-12-12 11:02",
+ "lan_ghi_cuoi_utc": "2026-12-12 12:02",
  "nguon": "Bybit v5 /v5/market/kline category=linear symbol=BTCUSDT",
  "cot": "t_ms,mo_utc,open,high,low,close,volume",
  "khung": {
   "H1": {
-   "nen_cuoi_mo_utc": "2026-12-12 10:00",
-   "t_ms": 1797069600000,
+   "nen_cuoi_mo_utc": "2026-12-12 11:00",
+   "t_ms": 1797073200000,
    "so_nen_moi": 1,
-   "close": "47694.6"
+   "close": "47646.7"
   },
   "H4": {
-   "nen_cuoi_mo_utc": "2026-12-12 04:00",
-   "t_ms": 1797048000000,
-   "so_nen_moi": 0,
-   "close": "47469.5"
+   "nen_cuoi_mo_utc": "2026-12-12 08:00",
+   "t_ms": 1797062400000,
+   "so_nen_moi": 1,
+   "close": "47646.7"
   },
   "H12": {
-   "nen_cuoi_mo_utc": "2026-12-11 12:00",
-   "t_ms": 1796990400000,
-   "so_nen_moi": 0,
-   "close": "46943.2"
+   "nen_cuoi_mo_utc": "2026-12-12 00:00",
+   "t_ms": 1797033600000,
+   "so_nen_moi": 1,
+   "close": "47646.7"
   },
   "D": {
    "nen_cuoi_mo_utc": "2026-12-11 00:00",
